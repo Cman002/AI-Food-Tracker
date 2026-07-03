@@ -6,13 +6,27 @@
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "snapcal",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "dark",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "supportsTablet": false,
+      "bundleIdentifier": "com.snapcal.app",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "SnapCal reads your active and resting energy burned, body weight, and workouts from Apple Health to personalize calorie targets, track weight progress, and show training load insights.",
+        "NSHealthUpdateUsageDescription": "SnapCal writes your logged meals — calories, protein, carbs, and fat — to Apple Health so your nutrition lives alongside the rest of your data."
+      }
     },
     "android": {
+      "package": "com.snapcal.app",
+      "permissions": [
+        "android.permission.health.READ_TOTAL_CALORIES_BURNED",
+        "android.permission.health.READ_ACTIVE_CALORIES_BURNED",
+        "android.permission.health.READ_WEIGHT",
+        "android.permission.health.READ_EXERCISE",
+        "android.permission.health.WRITE_NUTRITION"
+      ],
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0D0F12",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -20,7 +34,7 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "static",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
@@ -28,11 +42,35 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#0D0F12",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-sqlite",
+      "expo-font",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SnapCal uses the camera to photograph your meals so it can estimate their calories."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "SnapCal lets you pick an existing food photo to estimate its calories."
+        }
+      ],
+      [
+        "@kingstinct/react-native-healthkit",
+        {
+          "NSHealthShareUsageDescription": "SnapCal reads your active and resting energy burned, body weight, and workouts from Apple Health to personalize calorie targets, track weight progress, and show training load insights.",
+          "NSHealthUpdateUsageDescription": "SnapCal writes your logged meals — calories and macros — to Apple Health."
+        }
+      ],
+      "react-native-health-connect",
+      "expo-web-browser",
+      "expo-apple-authentication"
     ],
     "experiments": {
       "typedRoutes": true,

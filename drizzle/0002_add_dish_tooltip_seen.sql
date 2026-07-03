@@ -1,0 +1,1 @@
+ALTER TABLE `settings` ADD `dish_tooltip_seen` integer DEFAULT false NOT NULL;

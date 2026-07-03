@@ -1,0 +1,1 @@
+ALTER TABLE `settings` ADD `write_to_health` integer DEFAULT false NOT NULL;

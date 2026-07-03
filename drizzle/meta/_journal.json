@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1783106503129,
+      "tag": "0000_init",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1783110601261,
+      "tag": "0001_add_bodyweight_protein",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1783111497750,
+      "tag": "0002_add_dish_tooltip_seen",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1783113695524,
+      "tag": "0003_add_goal_weekly",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1783114151332,
+      "tag": "0004_add_write_to_health",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1783114862830,
+      "tag": "0005_ai_accuracy",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1783117999801,
+      "tag": "0006_pink_blink",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1783118592959,
+      "tag": "0007_clever_lorna_dane",
+      "breakpoints": true
+    }
+  ]
+}
