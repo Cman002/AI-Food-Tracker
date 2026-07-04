@@ -95,17 +95,22 @@ alter table public.settings enable row level security;
 alter table public.corrections enable row level security;
 alter table public.weight_logs enable row level security;
 
+drop policy if exists "own meals" on public.meals;
 create policy "own meals" on public.meals
   for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
 
+drop policy if exists "own dishes" on public.dishes;
 create policy "own dishes" on public.dishes
   for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
 
+drop policy if exists "own settings" on public.settings;
 create policy "own settings" on public.settings
   for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
 
+drop policy if exists "own corrections" on public.corrections;
 create policy "own corrections" on public.corrections
   for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
 
+drop policy if exists "own weight_logs" on public.weight_logs;
 create policy "own weight_logs" on public.weight_logs
   for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
